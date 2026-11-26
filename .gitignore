@@ -1,0 +1,36 @@
+# Python & environnements virtuels
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Données brutes & traces lourdes (Microsoft GUIDE)
+GUIDE_Train.csv
+GUIDE_Test.csv
+sim_inputs/
+*.parquet
+
+# Garder les petits résumés et figures dans results/
+!results/*.csv
+!results/*.png
+!results/*.pdf
+
+# Fichiers de compilation LaTeX (paper/)
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Système & éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

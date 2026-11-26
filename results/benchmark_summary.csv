@@ -1,0 +1,7 @@
+Controller,Weighted_Recall,Critical_Recall,MTTD_Median_s,MTTD_P95_s,Chattering_24h,Queue_P99,Ctrl_Latency_ms,Scenario
+FIFO,72.51,77.78,11990.3,25042.8,231.0,5248,0.046,Nominal
+Adaptive_Naive,96.02,94.44,105.6,724.4,126.0,0,0.13,Nominal
+Security_Rhythm,96.02,94.44,105.6,724.4,94.0,1,0.116,Nominal
+FIFO,62.95,69.44,14048.1,29254.3,75.0,12761,0.198,Sponge_Attack
+Adaptive_Naive,96.02,94.44,108.1,724.4,56.0,1,0.08,Sponge_Attack
+Security_Rhythm,96.02,94.44,112.1,724.4,62.0,83,0.102,Sponge_Attack
